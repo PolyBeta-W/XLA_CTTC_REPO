@@ -1,0 +1,10 @@
+# PYTHON
+venv/
+# C/C++ - PLATFORMIO
+.pio/
+.build/
+
+# VSCODE
+.vscode/
+*.log
+*.vsix
