@@ -19,6 +19,8 @@ source venv/bin/activate
 Sau đó: Ctrl + Shift + P -> Python: Select Interpreter -> chọn `.\venv\Scripts\python.exe`
 
 
-Chạy thử: python vision/main.py
-
-Build phần nhúng: Qua firmware>src>main.c và Build như bình thường.
+Chạy thử:
+```bash
+python vision/main.py
+```
+Build phần nhúng: Qua `firmware>src>main.c` và Build như bình thường.
