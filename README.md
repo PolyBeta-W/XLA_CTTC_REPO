@@ -1,8 +1,13 @@
-# **README**
+<div align="center">
+
+# XỬ LÝ ẢNH - THẦY TUYỀN
 
 | **TÊN** | **LỚP** |
 | :---: | :---: |
 | PHAN TUẤN ANH | CĐ TĐ 25B |
+| CÁC THÀNH VIÊN KHÁC | LỚP KHÁC |
+
+</div>
 
 ## YÊU CẦU
 
@@ -37,8 +42,7 @@ python vision/main.py
 
 Build phần nhúng: Qua `firmware>src>main.c` và Build như bình thường.
 
-```widget:task-progress
-```
+## CÁC HẠNG MỤC ĐÃ HOÀN THÀNH
 
 - [ ] MÁY TÍNH NHÚNG
 - [ ] VI ĐIỀU KHIỂN
