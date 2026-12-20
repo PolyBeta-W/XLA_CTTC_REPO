@@ -16,7 +16,7 @@
 
 ## SETUP ĐỂ CHẠY CHƯƠNG TRÌNH
 
-- Mở thư mục `XLA_CTTC` bằng VSCode.
+- Mở thư mục **`XLA_CTTC`** bằng VSCode.
 - Mở Terminal tại thư mục tại dự án (Dùng Ctrl + J và chú ý đường dẫn) và chạy lần lượt các lệnh sau:
 
 ```bash
@@ -26,21 +26,23 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-- Nếu đang xài Linux/MacOS thì `.\venv\Scripts\activate` thay bằng
+- Nếu đang xài Linux/MacOS thì **`.\venv\Scripts\activate`** thay bằng
 
 ```bash
 source venv/bin/activate
 ```
 
-Sau đó: Ctrl + Shift + P -> Python: Select Interpreter -> chọn `.\venv\Scripts\python.exe`
+Sau đó: **`Ctrl + Shift + P`** -> **`Python: Select Interpreter`** -> chọn **`.\venv\Scripts\python.exe`**
 
-Chạy thử:
+- Chạy thử:
 
 ```bash
 python vision/main.py
 ```
 
-Build phần nhúng: Qua `firmware>src>main.c` và Build như bình thường.
+- Build phần nhúng: Qua `firmware>src>main.c` và Build như bình thường.
+
+<br> <br> <br>
 
 ## CÁC HẠNG MỤC ĐÃ HOÀN THÀNH
 
