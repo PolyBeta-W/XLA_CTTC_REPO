@@ -1,4 +1,6 @@
 #include <Arduino.h>
+#include "../conf/config.h"
+#include "../inc/motor.h"
 
 void setup()
 {
